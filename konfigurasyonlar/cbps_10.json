@@ -1,0 +1,21 @@
+{
+  "best_value": 0.04935451869910806,
+  "best_params": {
+    "outer": 72,
+    "inner": 127,
+    "no_improve": 70,
+    "inner_no_improve": 74,
+    "top_n": 55,
+    "archive_limit": 62,
+    "beam_width": 50,
+    "force_rand": 0.6920267045035801,
+    "perturb_min": 3,
+    "perturb_max": 8,
+    "max_extra_cars": 2,
+    "consec_w": 0.6077105455601086,
+    "weight_sweep": 1,
+    "dirichlet_alpha": 0.4639416038889088
+  },
+  "metric": "igd_plus",
+  "tests": [1, 2, 3, 4, 5, 6, 7, 8]
+}

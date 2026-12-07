@@ -1,0 +1,31 @@
+{
+  "best_value": 0.2672769797785744,
+  "best_params": {
+    "outer": 360,
+    "inner": 200,
+    "no_improve": 70,
+    "inner_no_improve": 88,
+    "top_n": 70,
+    "archive_limit": 125,
+    "beam_width": 30,
+    "force_rand": 0.3220895382889187,
+    "perturb_min": 5,
+    "perturb_max": 10,
+    "max_extra_cars_big": 2,
+    "consec_w": 1.1743362762714407,
+    "weight_sweep": 1,
+    "max_combos": 100,
+    "dirichlet_alpha": 0.5722337598415055
+  },
+  "metric": "hv",
+  "tests": [
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ]
+}

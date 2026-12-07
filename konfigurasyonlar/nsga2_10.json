@@ -1,0 +1,25 @@
+{
+  "best_params": {
+    "pop_size": 400,
+    "cxpb": 0.6205486619239222,
+    "mutpb": 0.41054951980531196,
+    "day_swap_prob": 0.33300157907785266
+  },
+  "tuning_value": 0.09299399090440004,
+  "metric": "igd_plus",
+  "tests": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "runs_per_test": 30,
+  "seed_start": 1,
+  "time_cap_seconds": 300.0,
+  "evaluation_budget_upper_bound": 50000,
+  "not": "Temel NSGA-II bu parametrelerle çalıştırılmıştır; NSGA-II+ aynı parametrelerle, --enhanced 1 ve sınırsız değerlendirme bütçesiyle (yalnızca 300 s süre sınırı) çalıştırılmıştır."
+}
