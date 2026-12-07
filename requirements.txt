@@ -1,0 +1,6 @@
+numpy>=1.24
+pandas>=2.0
+scipy>=1.10
+openpyxl>=3.1
+deap>=1.4        # NSGA-II
+gurobipy>=11.0   # yalnızca skalerleştirme kodları (Gurobi lisansı gerekir)
